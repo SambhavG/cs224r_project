@@ -1,0 +1,6 @@
+*/__pycache__/*
+*.zip
+*.egg-info
+*.cpython*
+generate_plots/*
+*.ipynb
